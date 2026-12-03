@@ -1,6 +1,6 @@
 How we actually worked with our genAI teammate
 
-We did not write a formal protocol during the Architecture Investigation. Our early practice was informal: we pasted in whatever seemed relevant (the CI workflow file, a teammate’s QA report, the README) and asked questions as they came up. [If you had any informal expectations at the time, such as “use it to check our work,” add them here and label them as informal.]
+We did not write a formal protocol during the Architecture Investigation. Our early practice was informal: we pasted in whatever seemed relevant (the CI workflow file, a teammate’s QA report, the README) and asked questions as they came up.
 
 What went wrong without a protocol
 
